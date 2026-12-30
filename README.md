@@ -1,35 +1,41 @@
 # Shiva Preetham Chelimila
 
-**Software Engineer · C++ and Python · Backend systems and full-stack development**
+I'm a Computer Science and Engineering student at **JIIT Noida** (B.Tech, 2028). I build APIs in Python and interfaces in React, and I solve algorithm problems in C++. I'm looking for software engineering internships and new-grad roles.
 
-B.Tech in Computer Science and Engineering, JIIT Noida · Class of 2028  
-Seeking software engineering internships and new-grad roles.
-
-I build APIs and data processing tools that can recover interrupted work and show users how a decision was made.
+[Portfolio](https://shiva-preetham.github.io/) · [Get in touch](https://shiva-preetham.github.io/#contact)
 
 ## Selected projects
 
-### [Signal](https://github.com/Shiva-Preetham/Meta-Hackathon) · Reliable background jobs
+### [SaveFlow](https://github.com/Shiva-Preetham/SaveFlow-PayPal-AI-Hackathon) · Subscription retention on PayPal
 
-Signal groups customer feedback into issues and links each ranking to the original messages. I built a SQLite job queue that lets another worker reclaim abandoned jobs. [Concurrency tests](https://github.com/Shiva-Preetham/Meta-Hackathon/blob/597fc88b11abb0da155fbcec2beefc9ca24e058e/tests/test_queue.py) check that a late worker cannot overwrite the result.
+SaveFlow was my solo entry in the PayPal AI Hackathon. When a subscriber wants to cancel, it uses their reason and subscription history to suggest a pause, a discount, or a cheaper plan. The FastAPI backend checks each suggestion against the merchant's rules before applying changes in the PayPal sandbox. In a [50-case evaluation](https://github.com/Shiva-Preetham/SaveFlow-PayPal-AI-Hackathon/blob/main/backend/tests/eval/RESULTS.md) that included 10 prompt-injection attempts, every final offer followed the merchant's rules.
 
-### [ChurnSense](https://github.com/Shiva-Preetham/Agile-PBL) · Full-stack development
+[Live demo](https://saveflow-ufbx.onrender.com) · [Video walkthrough](https://youtu.be/_eDtsG07IjE)
 
-I worked on the backend and ML for this team project. A FastAPI service validates customer uploads and compares retention options by rescoring hypothetical changes. The React interface shows the reasoning. [CI](https://github.com/Shiva-Preetham/Agile-PBL/actions/workflows/ci.yml) tests the API on SQLite and PostgreSQL and builds the frontend.
+### [MarketLens Intelligence](https://github.com/Shiva-Preetham/MarketLens) · Indian equities dashboard
 
-### [ChronoTrace](https://github.com/Shiva-Preetham/ChronoTrace) · Video evidence review
+MarketLens tracks NSE and BSE stocks. Users can import holdings from broker screenshots or spreadsheets and see profit and loss, asset allocation, and maximum drawdown. I trained Random Forest and XGBoost models for individual stocks to estimate price direction five trading sessions ahead.
 
-ChronoTrace compares packing and return videos to flag possible item swaps. [Decision rules](https://github.com/Shiva-Preetham/ChronoTrace/blob/master/chronotrace/verdict.py) combine QR codes and tracking evidence and flag uncertainty for review. The offline demo uses synthetic clips and simulated tracks.
+[Live demo](https://market-lens-nu.vercel.app)
+
+### [MalariaVision](https://github.com/Shiva-Preetham/Image-Processing-CV-PBL) · Blood smear image classification
+
+Our four-person team at JIIT paired OpenCV with MobileNetV2 to highlight stained regions and classify individual cells. The React interface shows the image overlays alongside predictions served through FastAPI. On 4,144 held-out cell images, the classifier achieved **96.6% accuracy and 96.3% recall**.
+
+[Live demo](https://malariavision.vercel.app) · [Project report](https://github.com/Shiva-Preetham/Image-Processing-CV-PBL/blob/main/report/MalariaVision_Project_Report.pdf)
+
+### [Multi-Modal Claim Evidence Verifier](https://github.com/Shiva-Preetham/hackerrank-orchestrate-june26-multimodal-evidence-review) · HackerRank Orchestrate
+
+I built a two-pass verifier for damage claims involving cars, laptops, and packages. It uses Gemini to examine each photo, then combines the observations and checks the decision against evidence rules. The final decisions matched all 20 labeled sample claims. I placed **227th out of 1,773** in the competition.
 
 ## Technical skills
 
-- **Languages** · Python, C++, SQL
-- **Backend and data** · FastAPI, SQLAlchemy, PostgreSQL, SQLite
-- **Frontend** · React and TypeScript
-- **Tools** · Git, Docker Compose, pytest, GitHub Actions
+- **Languages** · Python, C++, SQL, JavaScript, TypeScript
+- **Backend** · FastAPI, SQLAlchemy, SQLite, REST APIs, webhooks
+- **Frontend** · React, HTML, CSS
+- **Machine learning and data** · PyTorch, OpenCV, scikit-learn, XGBoost, SHAP, pandas, NumPy
+- **Testing and deployment** · pytest, Git, GitHub Actions, Render, Vercel
 
 ## Problem solving
 
-My [C++ solutions](https://github.com/Shiva-Preetham/neetcode-submissions) include maintaining a [running median](https://github.com/Shiva-Preetham/neetcode-submissions/blob/main/Data%20Structures%20%26%20Algorithms/find-median-in-a-data-stream/submission-0.cpp) with two heaps and [merging timelines](https://github.com/Shiva-Preetham/neetcode-submissions/blob/main/Data%20Structures%20%26%20Algorithms/design-twitter-feed/submission-0.cpp) for a news feed.
-
-[Get in touch](https://shiva-preetham.github.io/#contact)
+I've solved **300+ problems on LeetCode**. My [C++ solutions](https://github.com/Shiva-Preetham/neetcode-submissions) include maintaining a [running median](https://github.com/Shiva-Preetham/neetcode-submissions/blob/main/Data%20Structures%20%26%20Algorithms/find-median-in-a-data-stream/submission-0.cpp) with two heaps and [merging timelines](https://github.com/Shiva-Preetham/neetcode-submissions/blob/main/Data%20Structures%20%26%20Algorithms/design-twitter-feed/submission-0.cpp) for a news feed.
